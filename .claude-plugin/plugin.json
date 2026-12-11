@@ -1,8 +1,8 @@
 {
   "name": "invoicifyai",
   "displayName": "InvoicifyAI",
-  "version": "1.0.0",
-  "description": "Review AI Receptionist calls, prepare invoice drafts and customer follow-ups, check receivables, and request AI calls to vendors or suppliers in your InvoicifyAI workspace.",
+  "version": "1.0.1",
+  "description": "Review saved calls, prepare invoice drafts, check receivables, and request Call for Me outbound AI calls (each call opens by announcing an AI assistant on a recorded line) in InvoicifyAI.",
   "author": {
     "name": "InvoicifyAI (14768868 Canada Inc.)",
     "email": "support@invoicifyai.com",
