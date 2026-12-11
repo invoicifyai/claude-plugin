@@ -1,7 +1,7 @@
 {
   "name": "invoicifyai",
   "displayName": "InvoicifyAI",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Review saved calls, prepare invoice drafts, check receivables, and request Call for Me outbound AI calls (each call opens by announcing an AI assistant on a recorded line) in InvoicifyAI.",
   "author": {
     "name": "InvoicifyAI (14768868 Canada Inc.)",
@@ -21,7 +21,7 @@
     "vendor-calls",
     "supplier-calls"
   ],
-  "icon": "./assets/logo.png",
+  "icon": ".claude-plugin/icon.png",
   "documentationUrl": "https://www.invoicifyai.com/integrations/mcp/docs",
   "supportUrl": "https://www.invoicifyai.com/contact",
   "privacyPolicyUrl": "https://www.invoicifyai.com/privacy",
